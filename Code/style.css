@@ -1,0 +1,315 @@
+/* PARAMETRAGE GLOBAL */
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans";
+    font-weight:400;
+}
+
+/* [PAGE D'ACCEUIL] */
+.hd{
+    height: 100vh;
+    width: 100%;
+    background-image: url(placeholders/mp02.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* [HEADER] */
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 25px;
+    padding-right: 7.5%;
+}
+.l_img {
+    height: 100px;
+    width: auto;
+    object-fit: contain;
+    margin-right: 25px;
+}
+.lg{
+    /* La partie du header qui ne bouge pas */
+    position: fixed;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 1;
+
+    /* UI DESIGN */
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(5px) saturate(200%);
+    border: none;
+    border-radius: 25px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-right: 1px solid rgba(255,255,255,0.2);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: normal;
+}
+nav ul li{
+    display: inline-block;
+    padding: 15px 25px;
+}
+nav ul li a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+nav ul li a:hover{
+    letter-spacing: 2px;
+    transition: .3s;
+}
+button{
+    /* UI DESIGN */
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(5px) saturate(200%);
+    border: none;
+    border-radius: 25px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-right: 1px solid rgba(255,255,255,0.2);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    padding: 15px 25px;
+    margin-top: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+button a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 18px;
+}
+button:hover{
+    transform: scale(1);
+    letter-spacing: 2px;
+    box-shadow: 0 5px 15px rgba(255,255,255,0.2);
+    transition: .3s;
+    cursor: pointer; 
+}
+
+/* Page d'acceuil - Textes */
+.welcome_box{
+    padding-top: 10rem;
+    padding-left: 50px;
+    width: 40%;
+    text-align: left;
+}
+.welcome_box li{
+    list-style-type: none;
+    display: column;
+    color: #ffffff;
+    padding-bottom: 25px;
+    font-size: 18px;
+}
+.welcome_box li h1{
+    font-size: 150px;
+    font-weight: bold;
+}
+
+/* [MAIN] */
+
+main {
+    height: 200vh;
+    background: #111;
+    padding: 20px;
+}
+
+main h1{
+    width: 30%;
+    height: 100px;
+    padding: 25px 10px;
+
+    color: white;
+    font-size: 38px;
+}
+
+.list {
+    height: 100%;
+    columns: 300px;
+}
+
+.list a {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 1em;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-right: 1px solid rgba(255,255,255,0.2);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5)
+}
+
+.list a:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.list img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* [FOOTER] */
+
+footer {
+    background: #111;
+    color: #ccc;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer-contact {
+    margin-bottom: 30px;
+}
+
+.footer-links {
+    margin: 20px 0;
+    font-size: 0.95rem;
+}
+
+.footer-links a {
+    color: #aaa;
+    text-decoration: none;
+    margin: 0 5px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-legal {
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #777;
+}
+
+.footer-legal a {
+    color: #777;
+    text-decoration: none;
+}
+
+.footer-legal a:hover {
+    color: white;
+}
+
+/* [LOG IN] */
+
+.login{
+    /* Aligner tout au centre */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    width: 100%;
+    background-image: url(placeholders/only_page.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.box{
+    position: relative;
+}
+
+.container{
+    position: relative;
+    width: 400px;
+    min-height: 400px;
+
+    /* UI DESIGN */
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(5px) saturate(200%);
+    border: none;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-right: 1px solid rgba(255,255,255,0.2);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    padding: 40px;
+}
+
+.form h1{
+    position: relative;
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+}
+
+.form h1::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 80px;
+    height: 4px;
+    background-color: white;
+}
+
+.form .inputBox{
+    width: 100%;
+    margin-top: 20px;
+}
+
+form .inputBox input{
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    border-radius: 35px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-right: 1px solid rgba(255,255,255,0.2);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.form .inputBox input::placeholder{
+    color: white;
+}
+
+.form .inputBox input[type="submit"]{
+    background: white;
+    color: #666;
+    max-width: 100%;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.forget{
+    margin-top: 5px;
+    color: white;
+}
+
+.forget a{
+    color: white;
+    font-weight: 600;
+}
